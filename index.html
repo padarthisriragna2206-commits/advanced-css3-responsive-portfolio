@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Your Portfolio</h1>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<button id="themeToggle">🌙 Toggle Theme</button>
+</header>
+<main><section><h2>Welcome</h2><p>Responsive portfolio homepage.</p></section><aside><h2>Highlights</h2><p>CSS Grid, Flexbox, Dark Mode.</p></aside></main>
+<footer><p>&copy; 2025 Your Name</p></footer>
+<script>
+const btn=document.getElementById('themeToggle');
+btn.addEventListener('click',()=>document.body.classList.toggle('dark-mode'));
+</script>
+</body>
+</html>
